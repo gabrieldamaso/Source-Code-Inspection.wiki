@@ -27,7 +27,8 @@ sua operação.
 | Pós-condição | O valor inserido é adicionado ao saldo total disponível. | 
 | Pontos de Inclusão | N/D | 
 | Pontos de Extensão | N/D | 
-Fluxo Principal
+
+Fluxo Principal:
 Ações do Ator Ações do Sistema
 1. O Cliente insere uma nota de papelmoeda.
 2. O Sistema mostra uma mensagem
