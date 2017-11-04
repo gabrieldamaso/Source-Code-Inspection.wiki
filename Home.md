@@ -122,18 +122,18 @@ Crie um relatório com o resultado da inspeção deste documento. Liste os defei
 | Inconsistência | Ocorre quando duas ou mais informações são contraditórias entre si. | 
 | Informação estranha | Informação desnecessária incluída nos requisitos do software que está sendo desenvolvido. | 
 
-Tabela 2. Defeitos de código [Jones 2009].
-Tipos de Defeito Descrição
-Comissão Ocorre quando existe algum segmento de código que foi implementado
-incorretamente, i.e., cuja implementação é diferente do que foi
-especificado.
-Inicialização Ocorre quando se tenta acessar uma variável que não foi inicializada.
-Computação Similar ao defeito de comissão; ocorre quando um valor é definido
-erroneamente para uma variável.
-Desempenho Algumas rotinas executam comandos ou laços (loops) desnecessários.
-Controle Ocorre quando um comando de desvio condicional é usado de forma
-incorreta.
-Excesso Existem trechos de código irrelevantes e desnecessários.
-Dados Ocorre quando uma estrutura de dados é manipulada de forma incorreta
-(por exemplo, quando se tenta acessar um índice inexistente de um
-vetor/matriz).
+#### Tabela 2. Defeitos de código [Jones 2009].
+| Tipos de Defeito | Descrição | 
+|---|---| 
+| Comissão | Ocorre quando existe algum segmento de código que foi implementado incorretamente, i.e., cuja implementação é diferente do que foi especificado. | 
+| Inicialização | Ocorre quando se tenta acessar uma variável que não foi inicializada. | 
+| Computação | Similar ao defeito de comissão; ocorre quando um valor é definido erroneamente para uma variável. | 
+| Desempenho | Algumas rotinas executam comandos ou laços (loops) desnecessários. | 
+| Controle | Ocorre quando um comando de desvio condicional é usado de forma incorreta. | 
+| Excesso | Existem trechos de código irrelevantes e desnecessários. | 
+| Dados | Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um vetor/matriz). | 
+
+## 4 Referências
+Pötter, H.; Schots, M. , 2011. InspectorX: _Um Jogo para o Aprendizado em Inspeção de Software._ Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
+Jones, C., 2009. _Software Engineering Best Practices_, McGraw-Hill Inc., New York, USA.
+Shull, F., 1998. _Developing Techniques for Using Software Documents: A Series of Empirical Studies_, Ph.D. Thesis, University of Maryland, College Park.
