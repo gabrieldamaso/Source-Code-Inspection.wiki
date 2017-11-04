@@ -14,7 +14,7 @@ sua operação.
 
 ## 1.3 Especificação dos Casos de Uso
 
-## 1.3.1 CSU01 – Inserir dinheiro
+### 1.3.1 CSU01 – Inserir dinheiro
 
 | Identificador | CSU01 | 
 |---|---|  
@@ -46,33 +46,36 @@ sua operação.
 | 3. O Cliente retira a nota de papel-moeda. |  | 
 |  | 4. Volta ao passo 6 do Fluxo Principal. | 
 
-
 ### 1.3.2 CSU02 – Solicitar bilhete
-Identificador CSU02
-Nome Solicitar bilhete
-Atores Cliente
-Sumário Um único bilhete de transporte é impresso.
-Complexidade Fácil
-Regras de Negócio N/D
-Pré-condições N/D
-Pós-condição Um bilhete é impresso e seu valor é debitado do saldo 
-disponível.
-Pontos de Inclusão N/D
-Pontos de Extensão N/D
-Fluxo Principal
-Ações do Ator Ações do Sistema
-1. O Cliente solicita impressão do bilhete
-de transporte.
-2. O Sistema verifica o saldo e emite o
-bilhete.
-3. O sistema informa o saldo atual. Caso
-de Uso é encerrado.
-Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.
-Ações do Ator Ações do Sistema
-1. O Sistema informa que o saldo é
-insuficiente.
-2. Volta ao passo 3 do Fluxo Principal.
-1.3.2 CSU03 – Solicitar troco
+
+| Identificador | CSU02 | 
+|---|---|  
+| Nome | Solicitar bilhete | 
+| Atores | Cliente | 
+| Sumário | Um único bilhete de transporte é impresso. | 
+| Complexidade | Fácil | 
+| Regras de Negócio | N/D | 
+| Pré-condições | N/D | 
+| Pós-condição | Um bilhete é impresso e seu valor é debitado do saldo disponível. | 
+| Pontos de Inclusão | N/D | 
+| Pontos de Extensão | N/D | 
+
+| Fluxo Principal |  | 
+|---|---| 
+| **Ações do Ator** | **Ações do Sistema** | 
+| 1. O Cliente solicita impressão do bilhete de transporte. |  | 
+|  | 2. O Sistema verifica o saldo e emite o bilhete. | 
+|  | 3. O sistema informa o saldo atual. Caso de Uso é encerrado. | 
+
+| Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete. |  | 
+|---|---| 
+| **Ações do Ator** | **Ações do Sistema** | 
+|  | 1. O Sistema informa que o saldo é insuficiente. | 
+|  | 2. Volta ao passo 3 do Fluxo Principal. | 
+
+### 1.3.2 CSU03 – Solicitar troco
+
+
 Identificador CSU03
 Nome Solicitar troco
 Atores Cliente
