@@ -28,8 +28,9 @@ sua operação.
 | Pontos de Inclusão | N/D | 
 | Pontos de Extensão | N/D | 
 
-Fluxo Principal:
-Ações do Ator Ações do Sistema
+| Fluxo Principal |
+| Ações do Ator | Ações do Sistema | 
+
 1. O Cliente insere uma nota de papelmoeda.
 2. O Sistema mostra uma mensagem
 informando para o Cliente aguardar
