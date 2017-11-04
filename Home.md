@@ -29,6 +29,7 @@ sua operação.
 | Pontos de Extensão | N/D | 
 
 | Fluxo Principal |
+|---|---| 
 | Ações do Ator | Ações do Sistema | 
 
 1. O Cliente insere uma nota de papelmoeda.
