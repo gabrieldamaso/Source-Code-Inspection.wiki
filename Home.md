@@ -99,23 +99,23 @@ sua operação.
 ## 1.4 Protótipos
 
 #### 1.4.1 Tela principal
-https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/prototipo.png?raw=true
+![](https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/prototipo.png?raw=true)
 
 ## 2 Projeto Orientado a Objetos
 #### 2.1 Diagrama de Classes Principal
-https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/diag_classes_principal.png?raw=true
+![](https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/diag_classes_principal.png?raw=true)
 
 #### 2.2 Diagrama de Classes de interação
-https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/diag_classes_interacao.png?raw=true
+![](https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/diag_classes_interacao.png?raw=true)
 
 #### 2.3 Diagrama de Seqüência – Inserir dinheiro
-https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/diag_sequencia_1.png?raw=true
+![](https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/diag_sequencia_1.png?raw=true)
 
 #### 2.4 Diagrama de Seqüência – Solicitar bilhete
-https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/diag_sequencia_2.png?raw=true
+![](https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/diag_sequencia_2.png?raw=true)
 
 #### 2.5 Diagrama de Seqüência – Solicitar troco
-https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/diag_sequencia_2.png?raw=true
+![](https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/diag_sequencia_2.png?raw=true)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
