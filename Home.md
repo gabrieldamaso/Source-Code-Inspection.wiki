@@ -11,6 +11,7 @@ sua operação.
 | Cliente | Usuário da máquina de vender bilhetes |  
 
 ## 1.2 Diagrama dos Casos de Uso
+![](https://github.com/gabrieldamaso/Source-Code-Inspection/blob/master/Source%20Code%20Inspection/img/diag_casos_de_uso.png?raw=true)
 
 ## 1.3 Especificação dos Casos de Uso
 
